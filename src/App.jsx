@@ -2,7 +2,7 @@ import { BrowserRouter, Link, Route, Routes, useLocation } from "react-router-do
 
 import Home from "./Home.jsx";
 import Veg from "./Veg.jsx";
-import NonVeg from "./Nonveg.jsx";
+import Nonveg from "./Nonveg.jsx";
 import Aboutus from "./Aboutus.jsx";
 import Cart from "./Cart.jsx";
 
@@ -73,7 +73,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/home" element={<Home />} />
         <Route path="/veg" element={<Veg />} />
-        <Route path="/nonveg" element={<NonVeg />} />
+        <Route path="/nonveg" element={<Nonveg />} />
         <Route path="/aboutus" element={<Aboutus />} />
         <Route path="/cart" element={<Cart />} />
       </Routes>

@@ -1,12 +1,12 @@
 import React from "react";
-import "./NonVeg.css";
+import "./Nonveg.css";
 import { useDispatch } from "react-redux";
 import { addToCart } from "./CartSlice";
 
 import 'react-toastify/dist/ReactToastify.css';
 import { toast, ToastContainer } from "react-toastify";
 
-function NonVeg() {
+function Nonveg() {
 
   const nonVegetables = [
     {
@@ -182,4 +182,4 @@ function NonVeg() {
   );
 }
 
-export default NonVeg;
+export default Nonveg;

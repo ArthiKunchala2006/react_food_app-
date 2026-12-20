@@ -58,7 +58,7 @@ function Cart() {
 
       )}
       <h1>The total Amount {totalAmount} </h1>
-      <QRCode value = {`upi://pay?pa=9346376201@axl&pn=MounikaStore&am=${totalAmount.toFixed(2)}&cu=INR`} />
+      <QRCode value = {`upi://pay?pa=7386965142@ibl&pn=Arthi&am=${totalAmount.toFixed(2)}&cu=INR`} />
     </div>
   );
 }

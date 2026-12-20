@@ -1,7 +1,7 @@
 import React from "react";
-import "./AboutUs.css";
+import "./Aboutus.css";
 
-function AboutUs() {
+function Aboutus() {
 
   const goTo = (path) => {
     window.location.href = path;
@@ -343,4 +343,4 @@ function AboutUs() {
   );
 }
 
-export default AboutUs;
+export default Aboutus;

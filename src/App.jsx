@@ -3,7 +3,7 @@ import { BrowserRouter, Link, Route, Routes, useLocation } from "react-router-do
 import Home from "./Home.jsx";
 import Veg from "./Veg.jsx";
 import NonVeg from "./Nonveg.jsx";
-import AboutUs from "./AboutUs.jsx";
+import Aboutus from "./Aboutus.jsx";
 import Cart from "./Cart.jsx";
 
 import { useSelector } from "react-redux";
@@ -74,7 +74,7 @@ function App() {
         <Route path="/home" element={<Home />} />
         <Route path="/veg" element={<Veg />} />
         <Route path="/nonveg" element={<NonVeg />} />
-        <Route path="/aboutus" element={<AboutUs />} />
+        <Route path="/aboutus" element={<Aboutus />} />
         <Route path="/cart" element={<Cart />} />
       </Routes>
 
